@@ -1,0 +1,572 @@
+Feb  3 17:43:58 10.71.57.0 u68305263 Connection from 10.71.57.0 port 49832 on 82.165.82.253 port 22 rdomain ""
+Feb  3 17:44:01 10.71.57.0 u68305263 Accepted password for u68305263 from 10.71.57.0 port 49832 ssh2
+Feb  3 17:44:01 10.71.57.0 u68305263 Starting session: subsystem 'sftp' for u68305263 from 10.71.57.0 port 49832 id 0
+Feb  3 17:44:02 10.71.57.0 u68305263 session opened for local user u68305263 from [10.71.57.0]
+Feb  3 17:44:37 10.71.57.0 u68305263 Connection from 10.71.57.0 port 55052 on 82.165.82.253 port 22 rdomain ""
+Feb  3 17:44:37 10.71.57.0 u68305263 Accepted password for u68305263 from 10.71.57.0 port 55052 ssh2
+Feb  3 17:44:37 10.71.57.0 u68305263 Connection from 10.71.57.0 port 55042 on 82.165.82.253 port 22 rdomain ""
+Feb  3 17:44:37 10.71.57.0 u68305263 Accepted password for u68305263 from 10.71.57.0 port 55042 ssh2
+Feb  3 17:44:37 10.71.57.0 u68305263 Starting session: subsystem 'sftp' for u68305263 from 10.71.57.0 port 55052 id 0
+Feb  3 17:44:37 10.71.57.0 u68305263 session opened for local user u68305263 from [10.71.57.0]
+Feb  3 17:44:37 10.71.57.0 u68305263 Starting session: subsystem 'sftp' for u68305263 from 10.71.57.0 port 55042 id 0
+Feb  3 17:44:37 10.71.57.0 u68305263 session opened for local user u68305263 from [10.71.57.0]
+Feb  3 17:44:38 10.71.57.0 u68305263 open "/.DS_Store" flags READ mode 0666
+Feb  3 17:44:38 10.71.57.0 u68305263 open "/index.html" flags READ mode 0666
+Feb  3 17:44:38 10.71.57.0 u68305263 close "/.DS_Store" bytes read 6148 written 0
+Feb  3 17:44:38 10.71.57.0 u68305263 [10.71.57.0|get|0|6148|0|0|0|2f2e44535f53746f7265|]
+Feb  3 17:44:38 10.71.57.0 u68305263 close "/index.html" bytes read 7510 written 0
+Feb  3 17:44:38 10.71.57.0 u68305263 [10.71.57.0|get|0|7510|0|0|0|2f696e6465782e68746d6c|]
+Feb  3 17:44:38 10.71.57.0 u68305263 open "/compliance/servicios.html" flags READ mode 0666
+Feb  3 17:44:38 10.71.57.0 u68305263 open "/compliance/nosotros.html" flags READ mode 0666
+Feb  3 17:44:38 10.71.57.0 u68305263 close "/compliance/servicios.html" bytes read 17953 written 0
+Feb  3 17:44:38 10.71.57.0 u68305263 [10.71.57.0|get|0|17953|0|0|0|2f636f6d706c69616e63652f736572766963696f732e68746d6c|]
+Feb  3 17:44:38 10.71.57.0 u68305263 close "/compliance/nosotros.html" bytes read 13613 written 0
+Feb  3 17:44:38 10.71.57.0 u68305263 [10.71.57.0|get|0|13613|0|0|0|2f636f6d706c69616e63652f6e6f736f74726f732e68746d6c|]
+Feb  3 17:44:38 10.71.57.0 u68305263 open "/compliance/index.html" flags READ mode 0666
+Feb  3 17:44:38 10.71.57.0 u68305263 open "/compliance/.DS_Store" flags READ mode 0666
+Feb  3 17:44:39 10.71.57.0 u68305263 close "/compliance/.DS_Store" bytes read 6148 written 0
+Feb  3 17:44:39 10.71.57.0 u68305263 [10.71.57.0|get|1|6148|0|0|0|2f636f6d706c69616e63652f2e44535f53746f7265|]
+Feb  3 17:44:39 10.71.57.0 u68305263 close "/compliance/index.html" bytes read 15519 written 0
+Feb  3 17:44:39 10.71.57.0 u68305263 [10.71.57.0|get|1|15519|0|0|0|2f636f6d706c69616e63652f696e6465782e68746d6c|]
+Feb  3 17:44:39 10.71.57.0 u68305263 open "/compliance/contacto.html" flags READ mode 0666
+Feb  3 17:44:39 10.71.57.0 u68305263 close "/compliance/contacto.html" bytes read 12754 written 0
+Feb  3 17:44:39 10.71.57.0 u68305263 [10.71.57.0|get|0|12754|0|0|0|2f636f6d706c69616e63652f636f6e746163746f2e68746d6c|]
+Feb  3 17:44:39 10.71.57.0 u68305263 open "/compliance/bat/rd-mailform.tpl" flags READ mode 0666
+Feb  3 17:44:39 10.71.57.0 u68305263 close "/compliance/bat/rd-mailform.tpl" bytes read 9883 written 0
+Feb  3 17:44:39 10.71.57.0 u68305263 [10.71.57.0|get|0|9883|0|0|0|2f636f6d706c69616e63652f6261742f72642d6d61696c666f726d2e74706c|]
+Feb  3 17:44:39 10.71.57.0 u68305263 open "/compliance/bat/rd-mailform.php" flags READ mode 0666
+Feb  3 17:44:39 10.71.57.0 u68305263 open "/compliance/bat/rd-mailform.config.json" flags READ mode 0666
+Feb  3 17:44:39 10.71.57.0 u68305263 close "/compliance/bat/rd-mailform.php" bytes read 4280 written 0
+Feb  3 17:44:39 10.71.57.0 u68305263 [10.71.57.0|get|0|4280|0|0|0|2f636f6d706c69616e63652f6261742f72642d6d61696c666f726d2e706870|]
+Feb  3 17:44:39 10.71.57.0 u68305263 close "/compliance/bat/rd-mailform.config.json" bytes read 166 written 0
+Feb  3 17:44:39 10.71.57.0 u68305263 [10.71.57.0|get|0|166|0|0|0|2f636f6d706c69616e63652f6261742f72642d6d61696c666f726d2e636f6e6669672e6a736f6e|]
+Feb  3 17:44:39 10.71.57.0 u68305263 open "/compliance/bat/reCaptcha.php" flags READ mode 0666
+Feb  3 17:44:40 10.71.57.0 u68305263 open "/compliance/bat/rd-search.php" flags READ mode 0666
+Feb  3 17:44:40 10.71.57.0 u68305263 close "/compliance/bat/reCaptcha.php" bytes read 1016 written 0
+Feb  3 17:44:40 10.71.57.0 u68305263 [10.71.57.0|get|1|1016|0|0|0|2f636f6d706c69616e63652f6261742f7265436170746368612e706870|]
+Feb  3 17:44:40 10.71.57.0 u68305263 close "/compliance/bat/rd-search.php" bytes read 7156 written 0
+Feb  3 17:44:40 10.71.57.0 u68305263 [10.71.57.0|get|0|7156|0|0|0|2f636f6d706c69616e63652f6261742f72642d7365617263682e706870|]
+Feb  3 17:44:40 10.71.57.0 u68305263 open "/compliance/bat/phpmailer/class.phpmailer.php" flags READ mode 0666
+Feb  3 17:44:40 10.71.57.0 u68305263 open "/compliance/bat/phpmailer/class.pop3.php" flags READ mode 0666
+Feb  3 17:44:40 10.71.57.0 u68305263 close "/compliance/bat/phpmailer/class.phpmailer.php" bytes read 122106 written 0
+Feb  3 17:44:40 10.71.57.0 u68305263 [10.71.57.0|get|0|122106|0|0|0|2f636f6d706c69616e63652f6261742f7068706d61696c65722f636c6173732e7068706d61696c65722e706870|]
+Feb  3 17:44:40 10.71.57.0 u68305263 close "/compliance/bat/phpmailer/class.pop3.php" bytes read 10735 written 0
+Feb  3 17:44:40 10.71.57.0 u68305263 [10.71.57.0|get|0|10735|0|0|0|2f636f6d706c69616e63652f6261742f7068706d61696c65722f636c6173732e706f70332e706870|]
+Feb  3 17:44:40 10.71.57.0 u68305263 open "/compliance/bat/phpmailer/PHPMailerAutoload.php" flags READ mode 0666
+Feb  3 17:44:40 10.71.57.0 u68305263 open "/compliance/bat/phpmailer/class.smtp.php" flags READ mode 0666
+Feb  3 17:44:40 10.71.57.0 u68305263 close "/compliance/bat/phpmailer/PHPMailerAutoload.php" bytes read 1689 written 0
+Feb  3 17:44:40 10.71.57.0 u68305263 close "/compliance/bat/phpmailer/class.smtp.php" bytes read 38432 written 0
+Feb  3 17:44:40 10.71.57.0 u68305263 [10.71.57.0|get|0|38432|0|0|0|2f636f6d706c69616e63652f6261742f7068706d61696c65722f636c6173732e736d74702e706870|]
+Feb  3 17:44:40 10.71.57.0 u68305263 [10.71.57.0|get|0|1689|0|0|0|2f636f6d706c69616e63652f6261742f7068706d61696c65722f5048504d61696c65724175746f6c6f61642e706870|]
+Feb  3 17:44:41 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/RequestParameters.php" flags READ mode 0666
+Feb  3 17:44:41 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/RequestMethod.php" flags READ mode 0666
+Feb  3 17:44:41 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/RequestMethod.php" bytes read 1599 written 0
+Feb  3 17:44:41 10.71.57.0 u68305263 [10.71.57.0|get|0|1599|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f526571756573744d6574686f642e706870|]
+Feb  3 17:44:41 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/RequestParameters.php" bytes read 2928 written 0
+Feb  3 17:44:41 10.71.57.0 u68305263 [10.71.57.0|get|0|2928|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f52657175657374506172616d65746572732e706870|]
+Feb  3 17:44:41 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/Response.php" flags READ mode 0666
+Feb  3 17:44:41 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/autoload.php" flags READ mode 0666
+Feb  3 17:44:41 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/Response.php" bytes read 2794 written 0
+Feb  3 17:44:41 10.71.57.0 u68305263 [10.71.57.0|get|0|2794|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f526573706f6e73652e706870|]
+Feb  3 17:44:41 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/autoload.php" bytes read 928 written 0
+Feb  3 17:44:41 10.71.57.0 u68305263 [10.71.57.0|get|0|928|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f6175746f6c6f61642e706870|]
+Feb  3 17:44:41 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/ReCaptcha.php" flags READ mode 0666
+Feb  3 17:44:41 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/RequestMethod/Socket.php" flags READ mode 0666
+Feb  3 17:44:41 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/ReCaptcha.php" bytes read 3267 written 0
+Feb  3 17:44:41 10.71.57.0 u68305263 [10.71.57.0|get|0|3267|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f5265436170746368612e706870|]
+Feb  3 17:44:41 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/RequestMethod/Socket.php" bytes read 2915 written 0
+Feb  3 17:44:41 10.71.57.0 u68305263 [10.71.57.0|get|0|2915|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f526571756573744d6574686f642f536f636b65742e706870|]
+Feb  3 17:44:41 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/RequestMethod/Curl.php" flags READ mode 0666
+Feb  3 17:44:41 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/RequestMethod/CurlPost.php" flags READ mode 0666
+Feb  3 17:44:42 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/RequestMethod/CurlPost.php" bytes read 2919 written 0
+Feb  3 17:44:42 10.71.57.0 u68305263 [10.71.57.0|get|1|2919|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f526571756573744d6574686f642f4375726c506f73742e706870|]
+Feb  3 17:44:42 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/RequestMethod/Curl.php" bytes read 2143 written 0
+Feb  3 17:44:42 10.71.57.0 u68305263 [10.71.57.0|get|1|2143|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f526571756573744d6574686f642f4375726c2e706870|]
+Feb  3 17:44:42 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/RequestMethod/SocketPost.php" flags READ mode 0666
+Feb  3 17:44:42 10.71.57.0 u68305263 open "/compliance/bat/ReCaptcha/RequestMethod/Post.php" flags READ mode 0666
+Feb  3 17:44:42 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/RequestMethod/Post.php" bytes read 2761 written 0
+Feb  3 17:44:42 10.71.57.0 u68305263 [10.71.57.0|get|0|2761|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f526571756573744d6574686f642f506f73742e706870|]
+Feb  3 17:44:42 10.71.57.0 u68305263 close "/compliance/bat/ReCaptcha/RequestMethod/SocketPost.php" bytes read 3825 written 0
+Feb  3 17:44:42 10.71.57.0 u68305263 [10.71.57.0|get|0|3825|0|0|0|2f636f6d706c69616e63652f6261742f5265436170746368612f526571756573744d6574686f642f536f636b6574506f73742e706870|]
+Feb  3 17:44:42 10.71.57.0 u68305263 open "/compliance/css/fonts.css" flags READ mode 0666
+Feb  3 17:44:42 10.71.57.0 u68305263 open "/compliance/css/style.css" flags READ mode 0666
+Feb  3 17:44:42 10.71.57.0 u68305263 close "/compliance/css/fonts.css" bytes read 191755 written 0
+Feb  3 17:44:42 10.71.57.0 u68305263 [10.71.57.0|get|0|191755|0|0|0|2f636f6d706c69616e63652f6373732f666f6e74732e637373|]
+Feb  3 17:44:42 10.71.57.0 u68305263 open "/compliance/css/bootstrap.css" flags READ mode 0666
+Feb  3 17:44:42 10.71.57.0 u68305263 close "/compliance/css/style.css" bytes read 238341 written 0
+Feb  3 17:44:42 10.71.57.0 u68305263 [10.71.57.0|get|0|238341|0|0|0|2f636f6d706c69616e63652f6373732f7374796c652e637373|]
+Feb  3 17:44:43 10.71.57.0 u68305263 close "/compliance/css/bootstrap.css" bytes read 124160 written 0
+Feb  3 17:44:43 10.71.57.0 u68305263 [10.71.57.0|get|1|124160|0|0|0|2f636f6d706c69616e63652f6373732f626f6f7473747261702e637373|]
+Feb  3 17:44:43 10.71.57.0 u68305263 open "/compliance/fonts/CormorantGaramond-Medium.ttf" flags READ mode 0666
+Feb  3 17:44:43 10.71.57.0 u68305263 open "/compliance/fonts/lg.ttf" flags READ mode 0666
+Feb  3 17:44:43 10.71.57.0 u68305263 close "/compliance/fonts/CormorantGaramond-Medium.ttf" bytes read 685472 written 0
+Feb  3 17:44:43 10.71.57.0 u68305263 [10.71.57.0|get|0|685472|0|0|0|2f636f6d706c69616e63652f666f6e74732f436f726d6f72616e74476172616d6f6e642d4d656469756d2e747466|]
+Feb  3 17:44:43 10.71.57.0 u68305263 close "/compliance/fonts/lg.ttf" bytes read 3880 written 0
+Feb  3 17:44:43 10.71.57.0 u68305263 [10.71.57.0|get|0|3880|0|0|0|2f636f6d706c69616e63652f666f6e74732f6c672e747466|]
+Feb  3 17:44:43 10.71.57.0 u68305263 open "/compliance/fonts/Linearicons.woff" flags READ mode 0666
+Feb  3 17:44:43 10.71.57.0 u68305263 open "/compliance/fonts/fl-bigmug-line.ttf" flags READ mode 0666
+Feb  3 17:44:43 10.71.57.0 u68305263 close "/compliance/fonts/Linearicons.woff" bytes read 404520 written 0
+Feb  3 17:44:43 10.71.57.0 u68305263 [10.71.57.0|get|0|404520|0|0|0|2f636f6d706c69616e63652f666f6e74732f4c696e65617269636f6e732e776f6666|]
+Feb  3 17:44:43 10.71.57.0 u68305263 close "/compliance/fonts/fl-bigmug-line.ttf" bytes read 42488 written 0
+Feb  3 17:44:43 10.71.57.0 u68305263 [10.71.57.0|get|0|42488|0|0|0|2f636f6d706c69616e63652f666f6e74732f666c2d6269676d75672d6c696e652e747466|]
+Feb  3 17:44:43 10.71.57.0 u68305263 open "/compliance/fonts/MaterialIcons-Regular.eot" flags READ mode 0666
+Feb  3 17:44:43 10.71.57.0 u68305263 open "/compliance/fonts/fontawesome-webfont.eot" flags READ mode 0666
+Feb  3 17:44:44 10.71.57.0 u68305263 close "/compliance/fonts/MaterialIcons-Regular.eot" bytes read 120622 written 0
+Feb  3 17:44:44 10.71.57.0 u68305263 [10.71.57.0|get|1|120622|0|0|0|2f636f6d706c69616e63652f666f6e74732f4d6174657269616c49636f6e732d526567756c61722e656f74|]
+Feb  3 17:44:44 10.71.57.0 u68305263 close "/compliance/fonts/fontawesome-webfont.eot" bytes read 165742 written 0
+Feb  3 17:44:44 10.71.57.0 u68305263 [10.71.57.0|get|1|165742|0|0|0|2f636f6d706c69616e63652f666f6e74732f666f6e74617765736f6d652d776562666f6e742e656f74|]
+Feb  3 17:44:44 10.71.57.0 u68305263 open "/compliance/fonts/Linearicons.ttf" flags READ mode 0666
+Feb  3 17:44:44 10.71.57.0 u68305263 open "/compliance/fonts/materialdesignicons-webfont.ttf" flags READ mode 0666
+Feb  3 17:44:44 10.71.57.0 u68305263 close "/compliance/fonts/materialdesignicons-webfont.ttf" bytes read 208468 written 0
+Feb  3 17:44:44 10.71.57.0 u68305263 [10.71.57.0|get|0|208468|0|0|0|2f636f6d706c69616e63652f666f6e74732f6d6174657269616c64657369676e69636f6e732d776562666f6e742e747466|]
+Feb  3 17:44:44 10.71.57.0 u68305263 close "/compliance/fonts/Linearicons.ttf" bytes read 404444 written 0
+Feb  3 17:44:44 10.71.57.0 u68305263 [10.71.57.0|get|0|404444|0|0|0|2f636f6d706c69616e63652f666f6e74732f4c696e65617269636f6e732e747466|]
+Feb  3 17:44:44 10.71.57.0 u68305263 open "/compliance/fonts/materialdesignicons-webfont.woff" flags READ mode 0666
+Feb  3 17:44:44 10.71.57.0 u68305263 open "/compliance/fonts/fontawesome-webfont.woff" flags READ mode 0666
+Feb  3 17:44:44 10.71.57.0 u68305263 close "/compliance/fonts/materialdesignicons-webfont.woff" bytes read 102552 written 0
+Feb  3 17:44:44 10.71.57.0 u68305263 [10.71.57.0|get|0|102552|0|0|0|2f636f6d706c69616e63652f666f6e74732f6d6174657269616c64657369676e69636f6e732d776562666f6e742e776f6666|]
+Feb  3 17:44:44 10.71.57.0 u68305263 close "/compliance/fonts/fontawesome-webfont.woff" bytes read 98024 written 0
+Feb  3 17:44:44 10.71.57.0 u68305263 [10.71.57.0|get|0|98024|0|0|0|2f636f6d706c69616e63652f666f6e74732f666f6e74617765736f6d652d776562666f6e742e776f6666|]
+Feb  3 17:44:44 10.71.57.0 u68305263 open "/compliance/fonts/lg.eot" flags READ mode 0666
+Feb  3 17:44:44 10.71.57.0 u68305263 open "/compliance/fonts/fl-bigmug-line.eot" flags READ mode 0666
+Feb  3 17:44:44 10.71.57.0 u68305263 close "/compliance/fonts/fl-bigmug-line.eot" bytes read 42716 written 0
+Feb  3 17:44:44 10.71.57.0 u68305263 [10.71.57.0|get|0|42716|0|0|0|2f636f6d706c69616e63652f666f6e74732f666c2d6269676d75672d6c696e652e656f74|]
+Feb  3 17:44:44 10.71.57.0 u68305263 close "/compliance/fonts/lg.eot" bytes read 4024 written 0
+Feb  3 17:44:44 10.71.57.0 u68305263 [10.71.57.0|get|0|4024|0|0|0|2f636f6d706c69616e63652f666f6e74732f6c672e656f74|]
+Feb  3 17:44:45 10.71.57.0 u68305263 open "/compliance/fonts/fontawesome-webfont.ttf" flags READ mode 0666
+Feb  3 17:44:45 10.71.57.0 u68305263 open "/compliance/fonts/MaterialIcons-Regular.ttf" flags READ mode 0666
+Feb  3 17:44:45 10.71.57.0 u68305263 close "/compliance/fonts/MaterialIcons-Regular.ttf" bytes read 107780 written 0
+Feb  3 17:44:45 10.71.57.0 u68305263 [10.71.57.0|get|0|107780|0|0|0|2f636f6d706c69616e63652f666f6e74732f4d6174657269616c49636f6e732d526567756c61722e747466|]
+Feb  3 17:44:45 10.71.57.0 u68305263 close "/compliance/fonts/fontawesome-webfont.ttf" bytes read 165548 written 0
+Feb  3 17:44:45 10.71.57.0 u68305263 [10.71.57.0|get|0|165548|0|0|0|2f636f6d706c69616e63652f666f6e74732f666f6e74617765736f6d652d776562666f6e742e747466|]
+Feb  3 17:44:45 10.71.57.0 u68305263 open "/compliance/fonts/MaterialIcons-Regular.woff" flags READ mode 0666
+Feb  3 17:44:45 10.71.57.0 u68305263 open "/compliance/fonts/materialdesignicons-webfont.eot" flags READ mode 0666
+Feb  3 17:44:45 10.71.57.0 u68305263 close "/compliance/fonts/MaterialIcons-Regular.woff" bytes read 63988 written 0
+Feb  3 17:44:45 10.71.57.0 u68305263 [10.71.57.0|get|0|63988|0|0|0|2f636f6d706c69616e63652f666f6e74732f4d6174657269616c49636f6e732d526567756c61722e776f6666|]
+Feb  3 17:44:45 10.71.57.0 u68305263 close "/compliance/fonts/materialdesignicons-webfont.eot" bytes read 208688 written 0
+Feb  3 17:44:45 10.71.57.0 u68305263 [10.71.57.0|get|0|208688|0|0|0|2f636f6d706c69616e63652f666f6e74732f6d6174657269616c64657369676e69636f6e732d776562666f6e742e656f74|]
+Feb  3 17:44:45 10.71.57.0 u68305263 open "/compliance/fonts/Linearicons.eot" flags READ mode 0666
+Feb  3 17:44:45 10.71.57.0 u68305263 open "/compliance/fonts/MaterialIcons-Regular.ijmap" flags READ mode 0666
+Feb  3 17:44:45 10.71.57.0 u68305263 close "/compliance/fonts/MaterialIcons-Regular.ijmap" bytes read 24119 written 0
+Feb  3 17:44:45 10.71.57.0 u68305263 [10.71.57.0|get|0|24119|0|0|0|2f636f6d706c69616e63652f666f6e74732f4d6174657269616c49636f6e732d526567756c61722e696a6d6170|]
+Feb  3 17:44:45 10.71.57.0 u68305263 close "/compliance/fonts/Linearicons.eot" bytes read 404624 written 0
+Feb  3 17:44:45 10.71.57.0 u68305263 [10.71.57.0|get|0|404624|0|0|0|2f636f6d706c69616e63652f666f6e74732f4c696e65617269636f6e732e656f74|]
+Feb  3 17:44:45 10.71.57.0 u68305263 open "/compliance/fonts/fontawesome-webfont.woff2" flags READ mode 0666
+Feb  3 17:44:45 10.71.57.0 u68305263 open "/compliance/fonts/Linearicons.svg" flags READ mode 0666
+Feb  3 17:44:46 10.71.57.0 u68305263 sent status No such file
+Feb  3 17:44:46 10.71.57.0 u68305263 close "/compliance/fonts/fontawesome-webfont.woff2" bytes read 77160 written 0
+Feb  3 17:44:46 10.71.57.0 u68305263 [10.71.57.0|get|1|77160|0|0|0|2f636f6d706c69616e63652f666f6e74732f666f6e74617765736f6d652d776562666f6e742e776f666632|]
+Feb  3 17:44:46 10.71.57.0 u68305263 close "/compliance/fonts/Linearicons.svg" bytes read 1567219 written 0
+Feb  3 17:44:46 10.71.57.0 u68305263 [10.71.57.0|get|1|1567219|0|0|0|2f636f6d706c69616e63652f666f6e74732f4c696e65617269636f6e732e737667|]
+Feb  3 17:44:46 10.71.57.0 u68305263 open "/compliance/fonts/materialdesignicons-webfont.svg" flags READ mode 0666
+Feb  3 17:44:46 10.71.57.0 u68305263 open "/compliance/fonts/fl-bigmug-line.woff" flags READ mode 0666
+Feb  3 17:44:46 10.71.57.0 u68305263 close "/compliance/fonts/materialdesignicons-webfont.svg" bytes read 1581343 written 0
+Feb  3 17:44:46 10.71.57.0 u68305263 [10.71.57.0|get|0|1581343|0|0|0|2f636f6d706c69616e63652f666f6e74732f6d6174657269616c64657369676e69636f6e732d776562666f6e742e737667|]
+Feb  3 17:44:46 10.71.57.0 u68305263 close "/compliance/fonts/fl-bigmug-line.woff" bytes read 21576 written 0
+Feb  3 17:44:46 10.71.57.0 u68305263 [10.71.57.0|get|0|21576|0|0|0|2f636f6d706c69616e63652f666f6e74732f666c2d6269676d75672d6c696e652e776f6666|]
+Feb  3 17:44:46 10.71.57.0 u68305263 open "/compliance/fonts/lg.woff" flags READ mode 0666
+Feb  3 17:44:46 10.71.57.0 u68305263 open "/compliance/fonts/lg.svg" flags READ mode 0666
+Feb  3 17:44:46 10.71.57.0 u68305263 close "/compliance/fonts/lg.svg" bytes read 8855 written 0
+Feb  3 17:44:46 10.71.57.0 u68305263 close "/compliance/fonts/lg.woff" bytes read 3956 written 0
+Feb  3 17:44:46 10.71.57.0 u68305263 [10.71.57.0|get|0|3956|0|0|0|2f636f6d706c69616e63652f666f6e74732f6c672e776f6666|]
+Feb  3 17:44:46 10.71.57.0 u68305263 [10.71.57.0|get|0|8855|0|0|0|2f636f6d706c69616e63652f666f6e74732f6c672e737667|]
+Feb  3 17:44:46 10.71.57.0 u68305263 open "/compliance/fonts/fl-bigmug-line.svg" flags READ mode 0666
+Feb  3 17:44:46 10.71.57.0 u68305263 open "/compliance/fonts/Mangaba.ttf" flags READ mode 0666
+Feb  3 17:44:46 10.71.57.0 u68305263 close "/compliance/fonts/fl-bigmug-line.svg" bytes read 276908 written 0
+Feb  3 17:44:46 10.71.57.0 u68305263 close "/compliance/fonts/Mangaba.ttf" bytes read 82516 written 0
+Feb  3 17:44:46 10.71.57.0 u68305263 [10.71.57.0|get|0|82516|0|0|0|2f636f6d706c69616e63652f666f6e74732f4d616e676162612e747466|]
+Feb  3 17:44:46 10.71.57.0 u68305263 [10.71.57.0|get|0|276908|0|0|0|2f636f6d706c69616e63652f666f6e74732f666c2d6269676d75672d6c696e652e737667|]
+Feb  3 17:44:47 10.71.57.0 u68305263 open "/compliance/fonts/Mangaba.otf" flags READ mode 0666
+Feb  3 17:44:47 10.71.57.0 u68305263 open "/compliance/fonts/MaterialIcons-Regular.woff2" flags READ mode 0666
+Feb  3 17:44:47 10.71.57.0 u68305263 close "/compliance/fonts/Mangaba.otf" bytes read 35524 written 0
+Feb  3 17:44:47 10.71.57.0 u68305263 [10.71.57.0|get|0|35524|0|0|0|2f636f6d706c69616e63652f666f6e74732f4d616e676162612e6f7466|]
+Feb  3 17:44:47 10.71.57.0 u68305263 close "/compliance/fonts/MaterialIcons-Regular.woff2" bytes read 36888 written 0
+Feb  3 17:44:47 10.71.57.0 u68305263 [10.71.57.0|get|0|36888|0|0|0|2f636f6d706c69616e63652f666f6e74732f4d6174657269616c49636f6e732d526567756c61722e776f666632|]
+Feb  3 17:44:47 10.71.57.0 u68305263 open "/compliance/fonts/materialdesignicons-webfont.woff2" flags READ mode 0666
+Feb  3 17:44:47 10.71.57.0 u68305263 open "/compliance/fonts/FontAwesome.otf" flags READ mode 0666
+Feb  3 17:44:47 10.71.57.0 u68305263 close "/compliance/fonts/materialdesignicons-webfont.woff2" bytes read 79756 written 0
+Feb  3 17:44:47 10.71.57.0 u68305263 [10.71.57.0|get|0|79756|0|0|0|2f636f6d706c69616e63652f666f6e74732f6d6174657269616c64657369676e69636f6e732d776562666f6e742e776f666632|]
+Feb  3 17:44:47 10.71.57.0 u68305263 close "/compliance/fonts/FontAwesome.otf" bytes read 134808 written 0
+Feb  3 17:44:47 10.71.57.0 u68305263 [10.71.57.0|get|0|134808|0|0|0|2f636f6d706c69616e63652f666f6e74732f466f6e74417765736f6d652e6f7466|]
+Feb  3 17:44:47 10.71.57.0 u68305263 open "/compliance/fonts/fontawesome-webfont.svg" flags READ mode 0666
+Feb  3 17:44:47 10.71.57.0 u68305263 open "/compliance/images/servicios.jpg" flags READ mode 0666
+Feb  3 17:44:47 10.71.57.0 u68305263 close "/compliance/fonts/fontawesome-webfont.svg" bytes read 444379 written 0
+Feb  3 17:44:47 10.71.57.0 u68305263 [10.71.57.0|get|0|444379|0|0|0|2f636f6d706c69616e63652f666f6e74732f666f6e74617765736f6d652d776562666f6e742e737667|]
+Feb  3 17:44:47 10.71.57.0 u68305263 close "/compliance/images/servicios.jpg" bytes read 193389 written 0
+Feb  3 17:44:47 10.71.57.0 u68305263 [10.71.57.0|get|0|193389|0|0|0|2f636f6d706c69616e63652f696d616765732f736572766963696f732e6a7067|]
+Feb  3 17:44:47 10.71.57.0 u68305263 open "/compliance/images/inicio.jpg" flags READ mode 0666
+Feb  3 17:44:47 10.71.57.0 u68305263 open "/compliance/images/nosotros.jpg" flags READ mode 0666
+Feb  3 17:44:48 10.71.57.0 u68305263 close "/compliance/images/inicio.jpg" bytes read 206515 written 0
+Feb  3 17:44:48 10.71.57.0 u68305263 [10.71.57.0|get|1|206515|0|0|0|2f636f6d706c69616e63652f696d616765732f696e6963696f2e6a7067|]
+Feb  3 17:44:48 10.71.57.0 u68305263 close "/compliance/images/nosotros.jpg" bytes read 141849 written 0
+Feb  3 17:44:48 10.71.57.0 u68305263 [10.71.57.0|get|1|141849|0|0|0|2f636f6d706c69616e63652f696d616765732f6e6f736f74726f732e6a7067|]
+Feb  3 17:44:48 10.71.57.0 u68305263 open "/compliance/images/logo01.png" flags READ mode 0666
+Feb  3 17:44:48 10.71.57.0 u68305263 open "/compliance/images/logo02.png" flags READ mode 0666
+Feb  3 17:44:48 10.71.57.0 u68305263 close "/compliance/images/logo01.png" bytes read 13182 written 0
+Feb  3 17:44:48 10.71.57.0 u68305263 [10.71.57.0|get|0|13182|0|0|0|2f636f6d706c69616e63652f696d616765732f6c6f676f30312e706e67|]
+Feb  3 17:44:48 10.71.57.0 u68305263 close "/compliance/images/logo02.png" bytes read 12451 written 0
+Feb  3 17:44:48 10.71.57.0 u68305263 [10.71.57.0|get|0|12451|0|0|0|2f636f6d706c69616e63652f696d616765732f6c6f676f30322e706e67|]
+Feb  3 17:44:48 10.71.57.0 u68305263 open "/compliance/images/grid-gallery-1-370x303.jpg" flags READ mode 0666
+Feb  3 17:44:48 10.71.57.0 u68305263 open "/compliance/images/image3.png" flags READ mode 0666
+Feb  3 17:44:48 10.71.57.0 u68305263 close "/compliance/images/grid-gallery-1-370x303.jpg" bytes read 2205 written 0
+Feb  3 17:44:48 10.71.57.0 u68305263 [10.71.57.0|get|0|2205|0|0|0|2f636f6d706c69616e63652f696d616765732f677269642d67616c6c6572792d312d333730783330332e6a7067|]
+Feb  3 17:44:48 10.71.57.0 u68305263 close "/compliance/images/image3.png" bytes read 51116 written 0
+Feb  3 17:44:48 10.71.57.0 u68305263 [10.71.57.0|get|0|51116|0|0|0|2f636f6d706c69616e63652f696d616765732f696d616765332e706e67|]
+Feb  3 17:44:48 10.71.57.0 u68305263 open "/compliance/images/clients-2-270x145.png" flags READ mode 0666
+Feb  3 17:44:48 10.71.57.0 u68305263 open "/compliance/images/image2.png" flags READ mode 0666
+Feb  3 17:44:48 10.71.57.0 u68305263 close "/compliance/images/clients-2-270x145.png" bytes read 3099 written 0
+Feb  3 17:44:48 10.71.57.0 u68305263 [10.71.57.0|get|0|3099|0|0|0|2f636f6d706c69616e63652f696d616765732f636c69656e74732d322d323730783134352e706e67|]
+Feb  3 17:44:48 10.71.57.0 u68305263 close "/compliance/images/image2.png" bytes read 17308 written 0
+Feb  3 17:44:48 10.71.57.0 u68305263 [10.71.57.0|get|0|17308|0|0|0|2f636f6d706c69616e63652f696d616765732f696d616765322e706e67|]
+Feb  3 17:44:49 10.71.57.0 u68305263 open "/compliance/images/home-banner-1-570x715.jpg" flags READ mode 0666
+Feb  3 17:44:49 10.71.57.0 u68305263 open "/compliance/images/gallery-original-9-800x1200.jpg" flags READ mode 0666
+Feb  3 17:44:49 10.71.57.0 u68305263 close "/compliance/images/gallery-original-9-800x1200.jpg" bytes read 9560 written 0
+Feb  3 17:44:49 10.71.57.0 u68305263 [10.71.57.0|get|0|9560|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d392d38303078313230302e6a7067|]
+Feb  3 17:44:49 10.71.57.0 u68305263 close "/compliance/images/home-banner-1-570x715.jpg" bytes read 4582 written 0
+Feb  3 17:44:49 10.71.57.0 u68305263 [10.71.57.0|get|0|4582|0|0|0|2f636f6d706c69616e63652f696d616765732f686f6d652d62616e6e65722d312d353730783731352e6a7067|]
+Feb  3 17:44:49 10.71.57.0 u68305263 open "/compliance/images/logo-default-196x47.png" flags READ mode 0666
+Feb  3 17:44:49 10.71.57.0 u68305263 open "/compliance/images/project-1-420x308.jpg" flags READ mode 0666
+Feb  3 17:44:49 10.71.57.0 u68305263 close "/compliance/images/logo-default-196x47.png" bytes read 2394 written 0
+Feb  3 17:44:49 10.71.57.0 u68305263 [10.71.57.0|get|0|2394|0|0|0|2f636f6d706c69616e63652f696d616765732f6c6f676f2d64656661756c742d3139367834372e706e67|]
+Feb  3 17:44:49 10.71.57.0 u68305263 close "/compliance/images/project-1-420x308.jpg" bytes read 2645 written 0
+Feb  3 17:44:49 10.71.57.0 u68305263 [10.71.57.0|get|0|2645|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f6a6563742d312d343230783330382e6a7067|]
+Feb  3 17:44:49 10.71.57.0 u68305263 open "/compliance/images/slider-2-1920x729.jpg" flags READ mode 0666
+Feb  3 17:44:49 10.71.57.0 u68305263 open "/compliance/images/team-3-370x406.jpg" flags READ mode 0666
+Feb  3 17:44:49 10.71.57.0 u68305263 close "/compliance/images/slider-2-1920x729.jpg" bytes read 16715 written 0
+Feb  3 17:44:49 10.71.57.0 u68305263 [10.71.57.0|get|0|16715|0|0|0|2f636f6d706c69616e63652f696d616765732f736c696465722d322d31393230783732392e6a7067|]
+Feb  3 17:44:49 10.71.57.0 u68305263 close "/compliance/images/team-3-370x406.jpg" bytes read 2605 written 0
+Feb  3 17:44:49 10.71.57.0 u68305263 [10.71.57.0|get|0|2605|0|0|0|2f636f6d706c69616e63652f696d616765732f7465616d2d332d333730783430362e6a7067|]
+Feb  3 17:44:49 10.71.57.0 u68305263 open "/compliance/images/image5.png" flags READ mode 0666
+Feb  3 17:44:49 10.71.57.0 u68305263 open "/compliance/images/product-7-270x280.png" flags READ mode 0666
+Feb  3 17:44:50 10.71.57.0 u68305263 close "/compliance/images/image5.png" bytes read 84592 written 0
+Feb  3 17:44:50 10.71.57.0 u68305263 [10.71.57.0|get|0|84592|0|0|0|2f636f6d706c69616e63652f696d616765732f696d616765352e706e67|]
+Feb  3 17:44:50 10.71.57.0 u68305263 close "/compliance/images/product-7-270x280.png" bytes read 3528 written 0
+Feb  3 17:44:50 10.71.57.0 u68305263 [10.71.57.0|get|1|3528|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f647563742d372d323730783238302e706e67|]
+Feb  3 17:44:50 10.71.57.0 u68305263 open "/compliance/images/gmap_marker_active.png" flags READ mode 0666
+Feb  3 17:44:50 10.71.57.0 u68305263 open "/compliance/images/image4.png" flags READ mode 0666
+Feb  3 17:44:50 10.71.57.0 u68305263 close "/compliance/images/gmap_marker_active.png" bytes read 925 written 0
+Feb  3 17:44:50 10.71.57.0 u68305263 [10.71.57.0|get|0|925|0|0|0|2f636f6d706c69616e63652f696d616765732f676d61705f6d61726b65725f6163746976652e706e67|]
+Feb  3 17:44:50 10.71.57.0 u68305263 close "/compliance/images/image4.png" bytes read 1868893 written 0
+Feb  3 17:44:50 10.71.57.0 u68305263 [10.71.57.0|get|0|1868893|0|0|0|2f636f6d706c69616e63652f696d616765732f696d616765342e706e67|]
+Feb  3 17:44:50 10.71.57.0 u68305263 open "/compliance/images/project-4-420x308.jpg" flags READ mode 0666
+Feb  3 17:44:50 10.71.57.0 u68305263 open "/compliance/images/gallery-original-1-1200x800.jpg" flags READ mode 0666
+Feb  3 17:44:50 10.71.57.0 u68305263 close "/compliance/images/project-4-420x308.jpg" bytes read 2645 written 0
+Feb  3 17:44:50 10.71.57.0 u68305263 [10.71.57.0|get|0|2645|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f6a6563742d342d343230783330382e6a7067|]
+Feb  3 17:44:50 10.71.57.0 u68305263 close "/compliance/images/gallery-original-1-1200x800.jpg" bytes read 11797 written 0
+Feb  3 17:44:50 10.71.57.0 u68305263 [10.71.57.0|get|0|11797|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d312d31323030783830302e6a7067|]
+Feb  3 17:44:50 10.71.57.0 u68305263 open "/compliance/images/slider-3-1920x729.jpg" flags READ mode 0666
+Feb  3 17:44:50 10.71.57.0 u68305263 open "/compliance/images/gallery-original-6-1200x800.jpg" flags READ mode 0666
+Feb  3 17:44:50 10.71.57.0 u68305263 close "/compliance/images/slider-3-1920x729.jpg" bytes read 16715 written 0
+Feb  3 17:44:50 10.71.57.0 u68305263 [10.71.57.0|get|0|16715|0|0|0|2f636f6d706c69616e63652f696d616765732f736c696465722d332d31393230783732392e6a7067|]
+Feb  3 17:44:50 10.71.57.0 u68305263 close "/compliance/images/gallery-original-6-1200x800.jpg" bytes read 11797 written 0
+Feb  3 17:44:50 10.71.57.0 u68305263 [10.71.57.0|get|0|11797|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d362d31323030783830302e6a7067|]
+Feb  3 17:44:50 10.71.57.0 u68305263 open "/compliance/images/grid-gallery-4-370x303.jpg" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 open "/compliance/images/gallery-original-11-800x1200.jpg" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 close "/compliance/images/grid-gallery-4-370x303.jpg" bytes read 2205 written 0
+Feb  3 17:44:51 10.71.57.0 u68305263 [10.71.57.0|get|1|2205|0|0|0|2f636f6d706c69616e63652f696d616765732f677269642d67616c6c6572792d342d333730783330332e6a7067|]
+Feb  3 17:44:51 10.71.57.0 u68305263 close "/compliance/images/gallery-original-11-800x1200.jpg" bytes read 9560 written 0
+Feb  3 17:44:51 10.71.57.0 u68305263 [10.71.57.0|get|0|9560|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d31312d38303078313230302e6a7067|]
+Feb  3 17:44:51 10.71.57.0 u68305263 open "/compliance/images/video-play.png" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 open "/compliance/images/clients-4-270x145.png" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 close "/compliance/images/video-play.png" bytes read 560 written 0
+Feb  3 17:44:51 10.71.57.0 u68305263 [10.71.57.0|get|0|560|0|0|0|2f636f6d706c69616e63652f696d616765732f766964656f2d706c61792e706e67|]
+Feb  3 17:44:51 10.71.57.0 u68305263 close "/compliance/images/clients-4-270x145.png" bytes read 3099 written 0
+Feb  3 17:44:51 10.71.57.0 u68305263 [10.71.57.0|get|0|3099|0|0|0|2f636f6d706c69616e63652f696d616765732f636c69656e74732d342d323730783134352e706e67|]
+Feb  3 17:44:51 10.71.57.0 u68305263 open "/compliance/images/bg-brush.png" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 open "/compliance/images/gallery-original-5-800x1200.jpg" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 close "/compliance/images/bg-brush.png" bytes read 3176 written 0
+Feb  3 17:44:51 10.71.57.0 u68305263 [10.71.57.0|get|0|3176|0|0|0|2f636f6d706c69616e63652f696d616765732f62672d62727573682e706e67|]
+Feb  3 17:44:51 10.71.57.0 u68305263 open "/compliance/images/_blank.png" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 close "/compliance/images/gallery-original-5-800x1200.jpg" bytes read 9560 written 0
+Feb  3 17:44:51 10.71.57.0 u68305263 [10.71.57.0|get|0|9560|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d352d38303078313230302e6a7067|]
+Feb  3 17:44:51 10.71.57.0 u68305263 open "/compliance/images/project-2-420x308.jpg" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 close "/compliance/images/_blank.png" bytes read 88 written 0
+Feb  3 17:44:51 10.71.57.0 u68305263 [10.71.57.0|get|0|88|0|0|0|2f636f6d706c69616e63652f696d616765732f5f626c616e6b2e706e67|]
+Feb  3 17:44:51 10.71.57.0 u68305263 open "/compliance/images/bg-parallax-1.jpg" flags READ mode 0666
+Feb  3 17:44:51 10.71.57.0 u68305263 close "/compliance/images/project-2-420x308.jpg" bytes read 2645 written 0
+Feb  3 17:44:51 10.71.57.0 u68305263 [10.71.57.0|get|0|2645|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f6a6563742d322d343230783330382e6a7067|]
+Feb  3 17:44:52 10.71.57.0 u68305263 open "/compliance/images/mCSB_buttons.png" flags READ mode 0666
+Feb  3 17:44:52 10.71.57.0 u68305263 close "/compliance/images/bg-parallax-1.jpg" bytes read 16198 written 0
+Feb  3 17:44:52 10.71.57.0 u68305263 [10.71.57.0|get|1|16198|0|0|0|2f636f6d706c69616e63652f696d616765732f62672d706172616c6c61782d312e6a7067|]
+Feb  3 17:44:52 10.71.57.0 u68305263 close "/compliance/images/mCSB_buttons.png" bytes read 1843 written 0
+Feb  3 17:44:52 10.71.57.0 u68305263 [10.71.57.0|get|0|1843|0|0|0|2f636f6d706c69616e63652f696d616765732f6d4353425f627574746f6e732e706e67|]
+Feb  3 17:44:52 10.71.57.0 u68305263 open "/compliance/images/gallery-original-3-800x1200.jpg" flags READ mode 0666
+Feb  3 17:44:52 10.71.57.0 u68305263 open "/compliance/images/user-16-100x100.jpg" flags READ mode 0666
+Feb  3 17:44:52 10.71.57.0 u68305263 close "/compliance/images/gallery-original-3-800x1200.jpg" bytes read 11797 written 0
+Feb  3 17:44:52 10.71.57.0 u68305263 [10.71.57.0|get|0|11797|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d332d38303078313230302e6a7067|]
+Feb  3 17:44:52 10.71.57.0 u68305263 open "/compliance/images/gallery-original-4-800x1200.jpg" flags READ mode 0666
+Feb  3 17:44:52 10.71.57.0 u68305263 close "/compliance/images/user-16-100x100.jpg" bytes read 621 written 0
+Feb  3 17:44:52 10.71.57.0 u68305263 [10.71.57.0|get|0|621|0|0|0|2f636f6d706c69616e63652f696d616765732f757365722d31362d313030783130302e6a7067|]
+Feb  3 17:44:52 10.71.57.0 u68305263 open "/compliance/images/bg-parallax-2.jpg" flags READ mode 0666
+Feb  3 17:44:52 10.71.57.0 u68305263 close "/compliance/images/gallery-original-4-800x1200.jpg" bytes read 9560 written 0
+Feb  3 17:44:52 10.71.57.0 u68305263 [10.71.57.0|get|0|9560|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d342d38303078313230302e6a7067|]
+Feb  3 17:44:52 10.71.57.0 u68305263 close "/compliance/images/bg-parallax-2.jpg" bytes read 15013 written 0
+Feb  3 17:44:52 10.71.57.0 u68305263 [10.71.57.0|get|0|15013|0|0|0|2f636f6d706c69616e63652f696d616765732f62672d706172616c6c61782d322e6a7067|]
+Feb  3 17:44:52 10.71.57.0 u68305263 open "/compliance/images/clients-1-270x145.png" flags READ mode 0666
+Feb  3 17:44:52 10.71.57.0 u68305263 open "/compliance/images/preloader.png" flags READ mode 0666
+Feb  3 17:44:52 10.71.57.0 u68305263 close "/compliance/images/clients-1-270x145.png" bytes read 3099 written 0
+Feb  3 17:44:52 10.71.57.0 u68305263 [10.71.57.0|get|0|3099|0|0|0|2f636f6d706c69616e63652f696d616765732f636c69656e74732d312d323730783134352e706e67|]
+Feb  3 17:44:53 10.71.57.0 u68305263 close "/compliance/images/preloader.png" bytes read 1963 written 0
+Feb  3 17:44:53 10.71.57.0 u68305263 [10.71.57.0|get|1|1963|0|0|0|2f636f6d706c69616e63652f696d616765732f7072656c6f616465722e706e67|]
+Feb  3 17:44:53 10.71.57.0 u68305263 open "/compliance/images/gallery-image-3-129x120.jpg" flags READ mode 0666
+Feb  3 17:44:53 10.71.57.0 u68305263 open "/compliance/images/gmap_marker.png" flags READ mode 0666
+Feb  3 17:44:53 10.71.57.0 u68305263 close "/compliance/images/gallery-image-3-129x120.jpg" bytes read 696 written 0
+Feb  3 17:44:53 10.71.57.0 u68305263 [10.71.57.0|get|0|696|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d696d6167652d332d313239783132302e6a7067|]
+Feb  3 17:44:53 10.71.57.0 u68305263 close "/compliance/images/gmap_marker.png" bytes read 925 written 0
+Feb  3 17:44:53 10.71.57.0 u68305263 [10.71.57.0|get|0|925|0|0|0|2f636f6d706c69616e63652f696d616765732f676d61705f6d61726b65722e706e67|]
+Feb  3 17:44:53 10.71.57.0 u68305263 open "/compliance/images/grid-gallery-2-370x303.jpg" flags READ mode 0666
+Feb  3 17:44:53 10.71.57.0 u68305263 open "/compliance/images/product-8-270x280.png" flags READ mode 0666
+Feb  3 17:44:53 10.71.57.0 u68305263 close "/compliance/images/grid-gallery-2-370x303.jpg" bytes read 2205 written 0
+Feb  3 17:44:53 10.71.57.0 u68305263 [10.71.57.0|get|0|2205|0|0|0|2f636f6d706c69616e63652f696d616765732f677269642d67616c6c6572792d322d333730783330332e6a7067|]
+Feb  3 17:44:53 10.71.57.0 u68305263 close "/compliance/images/product-8-270x280.png" bytes read 3528 written 0
+Feb  3 17:44:53 10.71.57.0 u68305263 [10.71.57.0|get|0|3528|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f647563742d382d323730783238302e706e67|]
+Feb  3 17:44:53 10.71.57.0 u68305263 open "/compliance/images/bg-top.png" flags READ mode 0666
+Feb  3 17:44:53 10.71.57.0 u68305263 open "/compliance/images/gallery-original-8-1200x800.jpg" flags READ mode 0666
+Feb  3 17:44:53 10.71.57.0 u68305263 close "/compliance/images/bg-top.png" bytes read 2604 written 0
+Feb  3 17:44:53 10.71.57.0 u68305263 [10.71.57.0|get|0|2604|0|0|0|2f636f6d706c69616e63652f696d616765732f62672d746f702e706e67|]
+Feb  3 17:44:53 10.71.57.0 u68305263 close "/compliance/images/gallery-original-8-1200x800.jpg" bytes read 11797 written 0
+Feb  3 17:44:53 10.71.57.0 u68305263 [10.71.57.0|get|0|11797|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d382d31323030783830302e6a7067|]
+Feb  3 17:44:53 10.71.57.0 u68305263 open "/compliance/images/gallery-image-4-129x120.jpg" flags READ mode 0666
+Feb  3 17:44:54 10.71.57.0 u68305263 open "/compliance/images/user-18-100x100.jpg" flags READ mode 0666
+Feb  3 17:44:54 10.71.57.0 u68305263 close "/compliance/images/gallery-image-4-129x120.jpg" bytes read 696 written 0
+Feb  3 17:44:54 10.71.57.0 u68305263 [10.71.57.0|get|1|696|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d696d6167652d342d313239783132302e6a7067|]
+Feb  3 17:44:54 10.71.57.0 u68305263 close "/compliance/images/user-18-100x100.jpg" bytes read 621 written 0
+Feb  3 17:44:54 10.71.57.0 u68305263 [10.71.57.0|get|0|621|0|0|0|2f636f6d706c69616e63652f696d616765732f757365722d31382d313030783130302e6a7067|]
+Feb  3 17:44:54 10.71.57.0 u68305263 open "/compliance/images/grid-gallery-5-370x303.jpg" flags READ mode 0666
+Feb  3 17:44:54 10.71.57.0 u68305263 open "/compliance/images/bg-pattern-boxed.png" flags READ mode 0666
+Feb  3 17:44:54 10.71.57.0 u68305263 close "/compliance/images/grid-gallery-5-370x303.jpg" bytes read 2205 written 0
+Feb  3 17:44:54 10.71.57.0 u68305263 [10.71.57.0|get|0|2205|0|0|0|2f636f6d706c69616e63652f696d616765732f677269642d67616c6c6572792d352d333730783330332e6a7067|]
+Feb  3 17:44:54 10.71.57.0 u68305263 close "/compliance/images/bg-pattern-boxed.png" bytes read 1532 written 0
+Feb  3 17:44:54 10.71.57.0 u68305263 [10.71.57.0|get|0|1532|0|0|0|2f636f6d706c69616e63652f696d616765732f62672d7061747465726e2d626f7865642e706e67|]
+Feb  3 17:44:54 10.71.57.0 u68305263 open "/compliance/images/isotope-loader.png" flags READ mode 0666
+Feb  3 17:44:54 10.71.57.0 u68305263 open "/compliance/images/quote-jean.png" flags READ mode 0666
+Feb  3 17:44:54 10.71.57.0 u68305263 close "/compliance/images/isotope-loader.png" bytes read 2508 written 0
+Feb  3 17:44:54 10.71.57.0 u68305263 [10.71.57.0|get|0|2508|0|0|0|2f636f6d706c69616e63652f696d616765732f69736f746f70652d6c6f616465722e706e67|]
+Feb  3 17:44:54 10.71.57.0 u68305263 close "/compliance/images/quote-jean.png" bytes read 1242 written 0
+Feb  3 17:44:54 10.71.57.0 u68305263 [10.71.57.0|get|0|1242|0|0|0|2f636f6d706c69616e63652f696d616765732f71756f74652d6a65616e2e706e67|]
+Feb  3 17:44:54 10.71.57.0 u68305263 open "/compliance/images/loading.gif" flags READ mode 0666
+Feb  3 17:44:54 10.71.57.0 u68305263 open "/compliance/images/project-5-420x308.jpg" flags READ mode 0666
+Feb  3 17:44:54 10.71.57.0 u68305263 close "/compliance/images/loading.gif" bytes read 4137 written 0
+Feb  3 17:44:54 10.71.57.0 u68305263 [10.71.57.0|get|0|4137|0|0|0|2f636f6d706c69616e63652f696d616765732f6c6f6164696e672e676966|]
+Feb  3 17:44:55 10.71.57.0 u68305263 open "/compliance/images/product-6-270x280.png" flags READ mode 0666
+Feb  3 17:44:55 10.71.57.0 u68305263 close "/compliance/images/project-5-420x308.jpg" bytes read 2645 written 0
+Feb  3 17:44:55 10.71.57.0 u68305263 [10.71.57.0|get|1|2645|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f6a6563742d352d343230783330382e6a7067|]
+Feb  3 17:44:55 10.71.57.0 u68305263 close "/compliance/images/product-6-270x280.png" bytes read 3528 written 0
+Feb  3 17:44:55 10.71.57.0 u68305263 [10.71.57.0|get|0|3528|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f647563742d362d323730783238302e706e67|]
+Feb  3 17:44:55 10.71.57.0 u68305263 open "/compliance/images/gallery-original-7-800x1200.jpg" flags READ mode 0666
+Feb  3 17:44:55 10.71.57.0 u68305263 open "/compliance/images/bg-breadcrumbs.jpg" flags READ mode 0666
+Feb  3 17:44:55 10.71.57.0 u68305263 close "/compliance/images/gallery-original-7-800x1200.jpg" bytes read 9560 written 0
+Feb  3 17:44:55 10.71.57.0 u68305263 [10.71.57.0|get|0|9560|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d372d38303078313230302e6a7067|]
+Feb  3 17:44:55 10.71.57.0 u68305263 open "/compliance/images/product-mini-2-108x100.png" flags READ mode 0666
+Feb  3 17:44:55 10.71.57.0 u68305263 close "/compliance/images/bg-breadcrumbs.jpg" bytes read 15437 written 0
+Feb  3 17:44:55 10.71.57.0 u68305263 [10.71.57.0|get|0|15437|0|0|0|2f636f6d706c69616e63652f696d616765732f62672d62726561646372756d62732e6a7067|]
+Feb  3 17:44:55 10.71.57.0 u68305263 open "/compliance/images/team-2-370x406.jpg" flags READ mode 0666
+Feb  3 17:44:55 10.71.57.0 u68305263 close "/compliance/images/product-mini-2-108x100.png" bytes read 1021 written 0
+Feb  3 17:44:55 10.71.57.0 u68305263 [10.71.57.0|get|0|1021|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f647563742d6d696e692d322d313038783130302e706e67|]
+Feb  3 17:44:55 10.71.57.0 u68305263 open "/compliance/images/gallery-original-10-1200x800.jpg" flags READ mode 0666
+Feb  3 17:44:55 10.71.57.0 u68305263 close "/compliance/images/team-2-370x406.jpg" bytes read 2605 written 0
+Feb  3 17:44:55 10.71.57.0 u68305263 [10.71.57.0|get|0|2605|0|0|0|2f636f6d706c69616e63652f696d616765732f7465616d2d322d333730783430362e6a7067|]
+Feb  3 17:44:55 10.71.57.0 u68305263 close "/compliance/images/gallery-original-10-1200x800.jpg" bytes read 11797 written 0
+Feb  3 17:44:55 10.71.57.0 u68305263 [10.71.57.0|get|0|11797|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d31302d31323030783830302e6a7067|]
+Feb  3 17:44:55 10.71.57.0 u68305263 open "/compliance/images/clients-3-270x145.png" flags READ mode 0666
+Feb  3 17:44:56 10.71.57.0 u68305263 open "/compliance/images/home-sidebar-394x255.jpg" flags READ mode 0666
+Feb  3 17:44:56 10.71.57.0 u68305263 close "/compliance/images/clients-3-270x145.png" bytes read 3099 written 0
+Feb  3 17:44:56 10.71.57.0 u68305263 [10.71.57.0|get|1|3099|0|0|0|2f636f6d706c69616e63652f696d616765732f636c69656e74732d332d323730783134352e706e67|]
+Feb  3 17:44:56 10.71.57.0 u68305263 close "/compliance/images/home-sidebar-394x255.jpg" bytes read 2339 written 0
+Feb  3 17:44:56 10.71.57.0 u68305263 [10.71.57.0|get|0|2339|0|0|0|2f636f6d706c69616e63652f696d616765732f686f6d652d736964656261722d333934783235352e6a7067|]
+Feb  3 17:44:56 10.71.57.0 u68305263 open "/compliance/images/vimeo-play.png" flags READ mode 0666
+Feb  3 17:44:56 10.71.57.0 u68305263 open "/compliance/images/gallery-image-1-129x120.jpg" flags READ mode 0666
+Feb  3 17:44:56 10.71.57.0 u68305263 close "/compliance/images/vimeo-play.png" bytes read 849 written 0
+Feb  3 17:44:56 10.71.57.0 u68305263 [10.71.57.0|get|0|849|0|0|0|2f636f6d706c69616e63652f696d616765732f76696d656f2d706c61792e706e67|]
+Feb  3 17:44:56 10.71.57.0 u68305263 open "/compliance/images/gallery-image-2-129x120.jpg" flags READ mode 0666
+Feb  3 17:44:56 10.71.57.0 u68305263 close "/compliance/images/gallery-image-1-129x120.jpg" bytes read 696 written 0
+Feb  3 17:44:56 10.71.57.0 u68305263 [10.71.57.0|get|0|696|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d696d6167652d312d313239783132302e6a7067|]
+Feb  3 17:44:56 10.71.57.0 u68305263 close "/compliance/images/gallery-image-2-129x120.jpg" bytes read 696 written 0
+Feb  3 17:44:56 10.71.57.0 u68305263 [10.71.57.0|get|0|696|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d696d6167652d322d313239783132302e6a7067|]
+Feb  3 17:44:56 10.71.57.0 u68305263 open "/compliance/images/bg-top-1.png" flags READ mode 0666
+Feb  3 17:44:56 10.71.57.0 u68305263 open "/compliance/images/youtube-play.png" flags READ mode 0666
+Feb  3 17:44:56 10.71.57.0 u68305263 close "/compliance/images/bg-top-1.png" bytes read 2483 written 0
+Feb  3 17:44:56 10.71.57.0 u68305263 [10.71.57.0|get|0|2483|0|0|0|2f636f6d706c69616e63652f696d616765732f62672d746f702d312e706e67|]
+Feb  3 17:44:56 10.71.57.0 u68305263 close "/compliance/images/youtube-play.png" bytes read 1083 written 0
+Feb  3 17:44:56 10.71.57.0 u68305263 [10.71.57.0|get|0|1083|0|0|0|2f636f6d706c69616e63652f696d616765732f796f75747562652d706c61792e706e67|]
+Feb  3 17:44:56 10.71.57.0 u68305263 open "/compliance/images/about-1-519x446.jpg" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/grid-gallery-3-370x303.jpg" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 close "/compliance/images/about-1-519x446.jpg" bytes read 3625 written 0
+Feb  3 17:44:57 10.71.57.0 u68305263 [10.71.57.0|get|1|3625|0|0|0|2f636f6d706c69616e63652f696d616765732f61626f75742d312d353139783434362e6a7067|]
+Feb  3 17:44:57 10.71.57.0 u68305263 close "/compliance/images/grid-gallery-3-370x303.jpg" bytes read 2205 written 0
+Feb  3 17:44:57 10.71.57.0 u68305263 [10.71.57.0|get|0|2205|0|0|0|2f636f6d706c69616e63652f696d616765732f677269642d67616c6c6572792d332d333730783330332e6a7067|]
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/slider-1-1920x729.jpg" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/user-17-100x100.jpg" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 close "/compliance/images/slider-1-1920x729.jpg" bytes read 16715 written 0
+Feb  3 17:44:57 10.71.57.0 u68305263 [10.71.57.0|get|0|16715|0|0|0|2f636f6d706c69616e63652f696d616765732f736c696465722d312d31393230783732392e6a7067|]
+Feb  3 17:44:57 10.71.57.0 u68305263 close "/compliance/images/user-17-100x100.jpg" bytes read 621 written 0
+Feb  3 17:44:57 10.71.57.0 u68305263 [10.71.57.0|get|0|621|0|0|0|2f636f6d706c69616e63652f696d616765732f757365722d31372d313030783130302e6a7067|]
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/team-1-370x406.jpg" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/product-mini-1-108x100.png" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 close "/compliance/images/team-1-370x406.jpg" bytes read 2605 written 0
+Feb  3 17:44:57 10.71.57.0 u68305263 [10.71.57.0|get|0|2605|0|0|0|2f636f6d706c69616e63652f696d616765732f7465616d2d312d333730783430362e6a7067|]
+Feb  3 17:44:57 10.71.57.0 u68305263 close "/compliance/images/product-mini-1-108x100.png" bytes read 1021 written 0
+Feb  3 17:44:57 10.71.57.0 u68305263 [10.71.57.0|get|0|1021|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f647563742d6d696e692d312d313038783130302e706e67|]
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/project-3-420x308.jpg" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/product-5-270x280.png" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 close "/compliance/images/project-3-420x308.jpg" bytes read 2645 written 0
+Feb  3 17:44:57 10.71.57.0 u68305263 [10.71.57.0|get|0|2645|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f6a6563742d332d343230783330382e6a7067|]
+Feb  3 17:44:57 10.71.57.0 u68305263 close "/compliance/images/product-5-270x280.png" bytes read 3528 written 0
+Feb  3 17:44:57 10.71.57.0 u68305263 [10.71.57.0|get|0|3528|0|0|0|2f636f6d706c69616e63652f696d616765732f70726f647563742d352d323730783238302e706e67|]
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/favicon.ico" flags READ mode 0666
+Feb  3 17:44:57 10.71.57.0 u68305263 open "/compliance/images/logo-inverse-196x42.png" flags READ mode 0666
+Feb  3 17:44:58 10.71.57.0 u68305263 close "/compliance/images/favicon.ico" bytes read 1150 written 0
+Feb  3 17:44:58 10.71.57.0 u68305263 [10.71.57.0|get|1|1150|0|0|0|2f636f6d706c69616e63652f696d616765732f66617669636f6e2e69636f|]
+Feb  3 17:44:58 10.71.57.0 u68305263 close "/compliance/images/logo-inverse-196x42.png" bytes read 2359 written 0
+Feb  3 17:44:58 10.71.57.0 u68305263 [10.71.57.0|get|1|2359|0|0|0|2f636f6d706c69616e63652f696d616765732f6c6f676f2d696e76657273652d3139367834322e706e67|]
+Feb  3 17:44:58 10.71.57.0 u68305263 open "/compliance/images/grid-gallery-6-370x303.jpg" flags READ mode 0666
+Feb  3 17:44:58 10.71.57.0 u68305263 open "/compliance/images/ajax-loader.gif" flags READ mode 0666
+Feb  3 17:44:58 10.71.57.0 u68305263 close "/compliance/images/grid-gallery-6-370x303.jpg" bytes read 2205 written 0
+Feb  3 17:44:58 10.71.57.0 u68305263 [10.71.57.0|get|0|2205|0|0|0|2f636f6d706c69616e63652f696d616765732f677269642d67616c6c6572792d362d333730783330332e6a7067|]
+Feb  3 17:44:58 10.71.57.0 u68305263 close "/compliance/images/ajax-loader.gif" bytes read 4137 written 0
+Feb  3 17:44:58 10.71.57.0 u68305263 [10.71.57.0|get|0|4137|0|0|0|2f636f6d706c69616e63652f696d616765732f616a61782d6c6f616465722e676966|]
+Feb  3 17:44:58 10.71.57.0 u68305263 open "/compliance/images/preloader.gif" flags READ mode 0666
+Feb  3 17:44:58 10.71.57.0 u68305263 open "/compliance/images/gallery-original-2-1200x800.jpg" flags READ mode 0666
+Feb  3 17:44:58 10.71.57.0 u68305263 close "/compliance/images/preloader.gif" bytes read 22225 written 0
+Feb  3 17:44:58 10.71.57.0 u68305263 [10.71.57.0|get|0|22225|0|0|0|2f636f6d706c69616e63652f696d616765732f7072656c6f616465722e676966|]
+Feb  3 17:44:58 10.71.57.0 u68305263 close "/compliance/images/gallery-original-2-1200x800.jpg" bytes read 11797 written 0
+Feb  3 17:44:58 10.71.57.0 u68305263 [10.71.57.0|get|0|11797|0|0|0|2f636f6d706c69616e63652f696d616765732f67616c6c6572792d6f726967696e616c2d322d31323030783830302e6a7067|]
+Feb  3 17:44:58 10.71.57.0 u68305263 open "/compliance/images/ie8-panel/warning_bar_0000_us.jpg" flags READ mode 0666
+Feb  3 17:44:58 10.71.57.0 u68305263 open "/compliance/images/banner/background-04-3840x120.jpg" flags READ mode 0666
+Feb  3 17:44:58 10.71.57.0 u68305263 close "/compliance/images/ie8-panel/warning_bar_0000_us.jpg" bytes read 808 written 0
+Feb  3 17:44:58 10.71.57.0 u68305263 [10.71.57.0|get|0|808|0|0|0|2f636f6d706c69616e63652f696d616765732f6965382d70616e656c2f7761726e696e675f6261725f303030305f75732e6a7067|]
+Feb  3 17:44:59 10.71.57.0 u68305263 close "/compliance/images/banner/background-04-3840x120.jpg" bytes read 28348 written 0
+Feb  3 17:44:59 10.71.57.0 u68305263 [10.71.57.0|get|1|28348|0|0|0|2f636f6d706c69616e63652f696d616765732f62616e6e65722f6261636b67726f756e642d30342d33383430783132302e6a7067|]
+Feb  3 17:44:59 10.71.57.0 u68305263 open "/compliance/images/banner/background-03-3840x620.jpg" flags READ mode 0666
+Feb  3 17:44:59 10.71.57.0 u68305263 open "/compliance/images/banner/background-04-1920x60.jpg" flags READ mode 0666
+Feb  3 17:44:59 10.71.57.0 u68305263 close "/compliance/images/banner/background-03-3840x620.jpg" bytes read 78413 written 0
+Feb  3 17:44:59 10.71.57.0 u68305263 [10.71.57.0|get|0|78413|0|0|0|2f636f6d706c69616e63652f696d616765732f62616e6e65722f6261636b67726f756e642d30332d33383430783632302e6a7067|]
+Feb  3 17:44:59 10.71.57.0 u68305263 close "/compliance/images/banner/background-04-1920x60.jpg" bytes read 5210 written 0
+Feb  3 17:44:59 10.71.57.0 u68305263 [10.71.57.0|get|0|5210|0|0|0|2f636f6d706c69616e63652f696d616765732f62616e6e65722f6261636b67726f756e642d30342d313932307836302e6a7067|]
+Feb  3 17:44:59 10.71.57.0 u68305263 open "/compliance/images/banner/foreground-04-3200x120.png" flags READ mode 0666
+Feb  3 17:44:59 10.71.57.0 u68305263 open "/compliance/images/banner/background-03-1920x310.jpg" flags READ mode 0666
+Feb  3 17:44:59 10.71.57.0 u68305263 close "/compliance/images/banner/foreground-04-3200x120.png" bytes read 9064 written 0
+Feb  3 17:44:59 10.71.57.0 u68305263 close "/compliance/images/banner/background-03-1920x310.jpg" bytes read 16715 written 0
+Feb  3 17:44:59 10.71.57.0 u68305263 [10.71.57.0|get|0|9064|0|0|0|2f636f6d706c69616e63652f696d616765732f62616e6e65722f666f726567726f756e642d30342d33323030783132302e706e67|]
+Feb  3 17:44:59 10.71.57.0 u68305263 [10.71.57.0|get|0|16715|0|0|0|2f636f6d706c69616e63652f696d616765732f62616e6e65722f6261636b67726f756e642d30332d31393230783331302e6a7067|]
+Feb  3 17:44:59 10.71.57.0 u68305263 open "/compliance/images/banner/foreground-03-1600x310.png" flags READ mode 0666
+Feb  3 17:44:59 10.71.57.0 u68305263 open "/compliance/images/banner/foreground-03-3200x620.png" flags READ mode 0666
+Feb  3 17:44:59 10.71.57.0 u68305263 close "/compliance/images/banner/foreground-03-1600x310.png" bytes read 230197 written 0
+Feb  3 17:44:59 10.71.57.0 u68305263 [10.71.57.0|get|0|230197|0|0|0|2f636f6d706c69616e63652f696d616765732f62616e6e65722f666f726567726f756e642d30332d31363030783331302e706e67|]
+Feb  3 17:44:59 10.71.57.0 u68305263 close "/compliance/images/banner/foreground-03-3200x620.png" bytes read 686911 written 0
+Feb  3 17:44:59 10.71.57.0 u68305263 [10.71.57.0|get|0|686911|0|0|0|2f636f6d706c69616e63652f696d616765732f62616e6e65722f666f726567726f756e642d30332d33323030783632302e706e67|]
+Feb  3 17:44:59 10.71.57.0 u68305263 open "/compliance/images/banner/foreground-04-1600x60.png" flags READ mode 0666
+Feb  3 17:45:00 10.71.57.0 u68305263 close "/compliance/images/banner/foreground-04-1600x60.png" bytes read 4680 written 0
+Feb  3 17:45:00 10.71.57.0 u68305263 [10.71.57.0|get|1|4680|0|0|0|2f636f6d706c69616e63652f696d616765732f62616e6e65722f666f726567726f756e642d30342d313630307836302e706e67|]
+Feb  3 17:45:00 10.71.57.0 u68305263 open "/compliance/js/html5shiv.min.js" flags READ mode 0666
+Feb  3 17:45:00 10.71.57.0 u68305263 close "/compliance/js/html5shiv.min.js" bytes read 2638 written 0
+Feb  3 17:45:00 10.71.57.0 u68305263 [10.71.57.0|get|0|2638|0|0|0|2f636f6d706c69616e63652f6a732f68746d6c35736869762e6d696e2e6a73|]
+Feb  3 17:45:00 10.71.57.0 u68305263 open "/compliance/js/script.js" flags READ mode 0666
+Feb  3 17:45:00 10.71.57.0 u68305263 open "/compliance/js/pointer-events.min.js" flags READ mode 0666
+Feb  3 17:45:00 10.71.57.0 u68305263 close "/compliance/js/script.js" bytes read 36357 written 0
+Feb  3 17:45:00 10.71.57.0 u68305263 [10.71.57.0|get|0|36357|0|0|0|2f636f6d706c69616e63652f6a732f7363726970742e6a73|]
+Feb  3 17:45:00 10.71.57.0 u68305263 close "/compliance/js/pointer-events.min.js" bytes read 1157 written 0
+Feb  3 17:45:00 10.71.57.0 u68305263 [10.71.57.0|get|0|1157|0|0|0|2f636f6d706c69616e63652f6a732f706f696e7465722d6576656e74732e6d696e2e6a73|]
+Feb  3 17:45:00 10.71.57.0 u68305263 open "/compliance/js/core.min.js" flags READ mode 0666
+Feb  3 17:45:00 10.71.57.0 u68305263 open "/css/templatemo-leadership-event.css" flags READ mode 0666
+Feb  3 17:45:00 10.71.57.0 u68305263 close "/compliance/js/core.min.js" bytes read 477807 written 0
+Feb  3 17:45:00 10.71.57.0 u68305263 [10.71.57.0|get|0|477807|0|0|0|2f636f6d706c69616e63652f6a732f636f72652e6d696e2e6a73|]
+Feb  3 17:45:00 10.71.57.0 u68305263 close "/css/templatemo-leadership-event.css" bytes read 20072 written 0
+Feb  3 17:45:00 10.71.57.0 u68305263 [10.71.57.0|get|0|20072|0|0|0|2f6373732f74656d706c6174656d6f2d6c6561646572736869702d6576656e742e637373|]
+Feb  3 17:45:00 10.71.57.0 u68305263 open "/css/bootstrap.min.css" flags READ mode 0666
+Feb  3 17:45:01 10.71.57.0 u68305263 open "/css/bootstrap-icons.css" flags READ mode 0666
+Feb  3 17:45:01 10.71.57.0 u68305263 close "/css/bootstrap.min.css" bytes read 163873 written 0
+Feb  3 17:45:01 10.71.57.0 u68305263 [10.71.57.0|get|1|163873|0|0|0|2f6373732f626f6f7473747261702e6d696e2e637373|]
+Feb  3 17:45:01 10.71.57.0 u68305263 close "/css/bootstrap-icons.css" bytes read 73273 written 0
+Feb  3 17:45:01 10.71.57.0 u68305263 [10.71.57.0|get|0|73273|0|0|0|2f6373732f626f6f7473747261702d69636f6e732e637373|]
+Feb  3 17:45:01 10.71.57.0 u68305263 open "/fonts/bootstrap-icons.woff" flags READ mode 0666
+Feb  3 17:45:01 10.71.57.0 u68305263 open "/fonts/bootstrap-icons.woff2" flags READ mode 0666
+Feb  3 17:45:01 10.71.57.0 u68305263 close "/fonts/bootstrap-icons.woff" bytes read 123384 written 0
+Feb  3 17:45:01 10.71.57.0 u68305263 [10.71.57.0|get|0|123384|0|0|0|2f666f6e74732f626f6f7473747261702d69636f6e732e776f6666|]
+Feb  3 17:45:01 10.71.57.0 u68305263 close "/fonts/bootstrap-icons.woff2" bytes read 92064 written 0
+Feb  3 17:45:01 10.71.57.0 u68305263 [10.71.57.0|get|0|92064|0|0|0|2f666f6e74732f626f6f7473747261702d69636f6e732e776f666632|]
+Feb  3 17:45:01 10.71.57.0 u68305263 open "/images/logo.png" flags READ mode 0666
+Feb  3 17:45:01 10.71.57.0 u68305263 open "/images/.DS_Store" flags READ mode 0666
+Feb  3 17:45:01 10.71.57.0 u68305263 close "/images/logo.png" bytes read 325782 written 0
+Feb  3 17:45:01 10.71.57.0 u68305263 [10.71.57.0|get|0|325782|0|0|0|2f696d616765732f6c6f676f2e706e67|]
+Feb  3 17:45:01 10.71.57.0 u68305263 close "/images/.DS_Store" bytes read 6148 written 0
+Feb  3 17:45:01 10.71.57.0 u68305263 [10.71.57.0|get|0|6148|0|0|0|2f696d616765732f2e44535f53746f7265|]
+Feb  3 17:45:02 10.71.57.0 u68305263 open "/images/terren-hurst-blgOFmPIlr0-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:02 10.71.57.0 u68305263 open "/images/trophywallpaper.jpeg" flags READ mode 0666
+Feb  3 17:45:02 10.71.57.0 u68305263 close "/images/terren-hurst-blgOFmPIlr0-unsplash.jpg" bytes read 108436 written 0
+Feb  3 17:45:02 10.71.57.0 u68305263 [10.71.57.0|get|0|108436|0|0|0|2f696d616765732f74657272656e2d68757273742d626c674f466d50496c72302d756e73706c6173682e6a7067|]
+Feb  3 17:45:02 10.71.57.0 u68305263 close "/images/trophywallpaper.jpeg" bytes read 91509 written 0
+Feb  3 17:45:02 10.71.57.0 u68305263 [10.71.57.0|get|0|91509|0|0|0|2f696d616765732f74726f70687977616c6c70617065722e6a706567|]
+Feb  3 17:45:02 10.71.57.0 u68305263 open "/images/maria-stewart-p4tj0g-_aMM-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:02 10.71.57.0 u68305263 close "/images/maria-stewart-p4tj0g-_aMM-unsplash.jpg" bytes read 165272 written 0
+Feb  3 17:45:02 10.71.57.0 u68305263 [10.71.57.0|get|0|165272|0|0|0|2f696d616765732f6d617269612d737465776172742d7034746a30672d5f614d4d2d756e73706c6173682e6a7067|]
+Feb  3 17:45:02 10.71.57.0 u68305263 open "/images/schedule/jason-goodman-bzqU01v-G54-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:02 10.71.57.0 u68305263 close "/images/schedule/jason-goodman-bzqU01v-G54-unsplash.jpg" bytes read 66898 written 0
+Feb  3 17:45:02 10.71.57.0 u68305263 [10.71.57.0|get|0|66898|0|0|0|2f696d616765732f7363686564756c652f6a61736f6e2d676f6f646d616e2d627a71553031762d4735342d756e73706c6173682e6a7067|]
+Feb  3 17:45:02 10.71.57.0 u68305263 open "/images/schedule/people-smiling-while-conference-room.jpg" flags READ mode 0666
+Feb  3 17:45:02 10.71.57.0 u68305263 open "/images/schedule/fabian-friedrich-JDUVM9_VaZE-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:02 10.71.57.0 u68305263 close "/images/schedule/fabian-friedrich-JDUVM9_VaZE-unsplash.jpg" bytes read 74266 written 0
+Feb  3 17:45:02 10.71.57.0 u68305263 [10.71.57.0|get|0|74266|0|0|0|2f696d616765732f7363686564756c652f66616269616e2d6672696564726963682d4a4455564d395f56615a452d756e73706c6173682e6a7067|]
+Feb  3 17:45:02 10.71.57.0 u68305263 close "/images/schedule/people-smiling-while-conference-room.jpg" bytes read 118487 written 0
+Feb  3 17:45:02 10.71.57.0 u68305263 [10.71.57.0|get|0|118487|0|0|0|2f696d616765732f7363686564756c652f70656f706c652d736d696c696e672d7768696c652d636f6e666572656e63652d726f6f6d2e6a7067|]
+Feb  3 17:45:03 10.71.57.0 u68305263 open "/images/schedule/clayton-cardinalli-JMoFpdqL3XM-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:03 10.71.57.0 u68305263 open "/images/schedule/jeshoots-com-TWRCH-GaKr4-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:03 10.71.57.0 u68305263 close "/images/schedule/clayton-cardinalli-JMoFpdqL3XM-unsplash.jpg" bytes read 80457 written 0
+Feb  3 17:45:03 10.71.57.0 u68305263 [10.71.57.0|get|0|80457|0|0|0|2f696d616765732f7363686564756c652f636c6179746f6e2d63617264696e616c6c692d4a4d6f467064714c33584d2d756e73706c6173682e6a7067|]
+Feb  3 17:45:03 10.71.57.0 u68305263 close "/images/schedule/jeshoots-com-TWRCH-GaKr4-unsplash.jpg" bytes read 65075 written 0
+Feb  3 17:45:03 10.71.57.0 u68305263 [10.71.57.0|get|0|65075|0|0|0|2f696d616765732f7363686564756c652f6a6573686f6f74732d636f6d2d54575243482d47614b72342d756e73706c6173682e6a7067|]
+Feb  3 17:45:03 10.71.57.0 u68305263 open "/images/schedule/business-woman-making-presentation-office.jpg" flags READ mode 0666
+Feb  3 17:45:03 10.71.57.0 u68305263 close "/images/schedule/business-woman-making-presentation-office.jpg" bytes read 113723 written 0
+Feb  3 17:45:03 10.71.57.0 u68305263 [10.71.57.0|get|0|113723|0|0|0|2f696d616765732f7363686564756c652f627573696e6573732d776f6d616e2d6d616b696e672d70726573656e746174696f6e2d6f66666963652e6a7067|]
+Feb  3 17:45:03 10.71.57.0 u68305263 open "/images/highlight/alexandre-pellaes-6vAjp0pscX0-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:03 10.71.57.0 u68305263 close "/images/highlight/alexandre-pellaes-6vAjp0pscX0-unsplash.jpg" bytes read 83881 written 0
+Feb  3 17:45:03 10.71.57.0 u68305263 [10.71.57.0|get|0|83881|0|0|0|2f696d616765732f686967686c696768742f616c6578616e6472652d70656c6c6165732d3676416a703070736358302d756e73706c6173682e6a7067|]
+Feb  3 17:45:03 10.71.57.0 u68305263 open "/images/highlight/jakob-dalbjorn-cuKJre3nyYc-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:03 10.71.57.0 u68305263 open "/images/highlight/miguel-henriques--8atMWER8bI-unsplash.jpg" flags READ mode 0666
+Feb  3 17:45:03 10.71.57.0 u68305263 close "/images/highlight/jakob-dalbjorn-cuKJre3nyYc-unsplash.jpg" bytes read 68209 written 0
+Feb  3 17:45:03 10.71.57.0 u68305263 [10.71.57.0|get|0|68209|0|0|0|2f696d616765732f686967686c696768742f6a616b6f622d64616c626a6f726e2d63754b4a7265336e7959632d756e73706c6173682e6a7067|]
+Feb  3 17:45:03 10.71.57.0 u68305263 close "/images/highlight/miguel-henriques--8atMWER8bI-unsplash.jpg" bytes read 70773 written 0
+Feb  3 17:45:03 10.71.57.0 u68305263 [10.71.57.0|get|0|70773|0|0|0|2f696d616765732f686967686c696768742f6d696775656c2d68656e7269717565732d2d3861744d5745523862492d756e73706c6173682e6a7067|]
+Feb  3 17:45:04 10.71.57.0 u68305263 open "/images/trofeos/trofeos1.png" flags READ mode 0666
+Feb  3 17:45:04 10.71.57.0 u68305263 open "/images/trofeos/trofeos3.png" flags READ mode 0666
+Feb  3 17:45:04 10.71.57.0 u68305263 close "/images/trofeos/trofeos1.png" bytes read 2417680 written 0
+Feb  3 17:45:04 10.71.57.0 u68305263 [10.71.57.0|get|0|2417680|0|0|0|2f696d616765732f74726f66656f732f74726f66656f73312e706e67|]
+Feb  3 17:45:04 10.71.57.0 u68305263 open "/images/trofeos/trofeos2.png" flags READ mode 0666
+Feb  3 17:45:04 10.71.57.0 u68305263 close "/images/trofeos/trofeos3.png" bytes read 3561395 written 0
+Feb  3 17:45:04 10.71.57.0 u68305263 [10.71.57.0|get|0|3561395|0|0|0|2f696d616765732f74726f66656f732f74726f66656f73332e706e67|]
+Feb  3 17:45:04 10.71.57.0 u68305263 close "/images/trofeos/trofeos2.png" bytes read 2315429 written 0
+Feb  3 17:45:04 10.71.57.0 u68305263 [10.71.57.0|get|0|2315429|0|0|0|2f696d616765732f74726f66656f732f74726f66656f73322e706e67|]
+Feb  3 17:45:04 10.71.57.0 u68305263 open "/images/avatar/pretty-smiling-joyfully-female-with-fair-hair-dressed-casually-looking-with-satisfaction.jpg" flags READ mode 0666
+Feb  3 17:45:04 10.71.57.0 u68305263 close "/images/avatar/pretty-smiling-joyfully-female-with-fair-hair-dressed-casually-looking-with-satisfaction.jpg" bytes read 44252 written 0
+Feb  3 17:45:04 10.71.57.0 u68305263 [10.71.57.0|get|0|44252|0|0|0|2f696d616765732f6176617461722f7072657474792d736d696c696e672d6a6f7966756c6c792d66656d616c652d776974682d666169722d686169722d647265737365642d63617375616c6c792d6c6f6f6b696e672d776974682d736174697366616374696f6e2e6a7067|]
+Feb  3 17:45:04 10.71.57.0 u68305263 open "/images/avatar/portrait-good-looking-brunette-young-asian-woman.jpg" flags READ mode 0666
+Feb  3 17:45:05 10.71.57.0 u68305263 open "/images/avatar/senior-man-white-sweater-eyeglasses.jpg" flags READ mode 0666
+Feb  3 17:45:05 10.71.57.0 u68305263 close "/images/avatar/portrait-good-looking-brunette-young-asian-woman.jpg" bytes read 45014 written 0
+Feb  3 17:45:05 10.71.57.0 u68305263 [10.71.57.0|get|1|45014|0|0|0|2f696d616765732f6176617461722f706f7274726169742d676f6f642d6c6f6f6b696e672d6272756e657474652d796f756e672d617369616e2d776f6d616e2e6a7067|]
+Feb  3 17:45:05 10.71.57.0 u68305263 close "/images/avatar/senior-man-white-sweater-eyeglasses.jpg" bytes read 39797 written 0
+Feb  3 17:45:05 10.71.57.0 u68305263 [10.71.57.0|get|0|39797|0|0|0|2f696d616765732f6176617461722f73656e696f722d6d616e2d77686974652d737765617465722d657965676c61737365732e6a7067|]
+Feb  3 17:45:05 10.71.57.0 u68305263 open "/images/avatar/indoor-shot-beautiful-happy-african-american-woman-smiling-cheerfully-keeping-her-arms-folded-relaxing-indoors-after-morning-lectures-university.jpg" flags READ mode 0666
+Feb  3 17:45:05 10.71.57.0 u68305263 open "/images/avatar/happy-asian-man-standing-with-arms-crossed-grey-wall.jpg" flags READ mode 0666
+Feb  3 17:45:05 10.71.57.0 u68305263 close "/images/avatar/indoor-shot-beautiful-happy-african-american-woman-smiling-cheerfully-keeping-her-arms-folded-relaxing-indoors-after-morning-lectures-university.jpg" bytes read 40691 written 0
+Feb  3 17:45:05 10.71.57.0 u68305263 [10.71.57.0|get|0|40691|0|0|0|2f696d616765732f6176617461722f696e646f6f722d73686f742d62656175746966756c2d68617070792d6166726963616e2d616d65726963616e2d776f6d616e2d736d696c696e672d636865657266756c6c792d6b656570696e672d6865722d61726d732d666f6c6465642d72656c6178696e672d696e646f6f72732d61667465722d6d6f726e696e672d6c656374757265732d756e69766572736974792e6a7067|]
+Feb  3 17:45:05 10.71.57.0 u68305263 close "/images/avatar/happy-asian-man-standing-with-arms-crossed-grey-wall.jpg" bytes read 35224 written 0
+Feb  3 17:45:05 10.71.57.0 u68305263 [10.71.57.0|get|0|35224|0|0|0|2f696d616765732f6176617461722f68617070792d617369616e2d6d616e2d7374616e64696e672d776974682d61726d732d63726f737365642d677265792d77616c6c2e6a7067|]
+Feb  3 17:45:05 10.71.57.0 u68305263 open "/js/click-scroll.js" flags READ mode 0666
+Feb  3 17:45:05 10.71.57.0 u68305263 open "/js/bootstrap.min.js" flags READ mode 0666
+Feb  3 17:45:05 10.71.57.0 u68305263 close "/js/click-scroll.js" bytes read 1273 written 0
+Feb  3 17:45:05 10.71.57.0 u68305263 [10.71.57.0|get|0|1273|0|0|0|2f6a732f636c69636b2d7363726f6c6c2e6a73|]
+Feb  3 17:45:05 10.71.57.0 u68305263 close "/js/bootstrap.min.js" bytes read 59219 written 0
+Feb  3 17:45:05 10.71.57.0 u68305263 [10.71.57.0|get|0|59219|0|0|0|2f6a732f626f6f7473747261702e6d696e2e6a73|]
+Feb  3 17:45:05 10.71.57.0 u68305263 open "/js/jquery.min.js" flags READ mode 0666
+Feb  3 17:45:05 10.71.57.0 u68305263 open "/js/jquery.sticky.js" flags READ mode 0666
+Feb  3 17:45:05 10.71.57.0 u68305263 close "/js/jquery.min.js" bytes read 85658 written 0
+Feb  3 17:45:05 10.71.57.0 u68305263 [10.71.57.0|get|0|85658|0|0|0|2f6a732f6a71756572792e6d696e2e6a73|]
+Feb  3 17:45:06 10.71.57.0 u68305263 open "/js/custom.js" flags READ mode 0666
+Feb  3 17:45:06 10.71.57.0 u68305263 close "/js/jquery.sticky.js" bytes read 7301 written 0
+Feb  3 17:45:06 10.71.57.0 u68305263 [10.71.57.0|get|1|7301|0|0|0|2f6a732f6a71756572792e737469636b792e6a73|]
+Feb  3 17:45:06 10.71.57.0 u68305263 close "/js/custom.js" bytes read 668 written 0
+Feb  3 17:45:06 10.71.57.0 u68305263 [10.71.57.0|get|0|668|0|0|0|2f6a732f637573746f6d2e6a73|]
+Feb  3 17:45:06 10.71.57.0 u68305263 open "/logs/access.log.05.7.gz" flags READ mode 0666
+Feb  3 17:45:06 10.71.57.0 u68305263 open "/logs/sftp.log" flags READ mode 0666
+Feb  3 17:45:06 10.71.57.0 u68305263 close "/logs/access.log.05.7.gz" bytes read 4076 written 0
+Feb  3 17:45:06 10.71.57.0 u68305263 [10.71.57.0|get|0|4076|0|0|0|2f6c6f67732f6163636573732e6c6f672e30352e372e677a|]
